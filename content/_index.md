@@ -17,4 +17,4 @@ I'm a second-year master’s student in mathematics at the University of Bonn wi
 
 Before my studies at the University of Bonn, I completed my bachelor's degree in mathematics at the University of Helsinki. For more details, consult my academic [CV](/cv.pdf).
 
-Reach me at niklasarppe[at]uni-bonn[dot]de.
+You can reach me at niklasarppe[at]uni-bonn[dot]de.
