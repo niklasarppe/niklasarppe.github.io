@@ -8,7 +8,7 @@ math = true
 
 ## Winter semester 2026/2027
 
-Together with Lewis Ngo, I am organizing a learning seminar on topological
+Together with [Lewis Ngo](https://lewisngo.github.io/), I am organizing a learning seminar on topological
 cyclic homology at the University of Bonn. More information and the syllabus can be found [here](/tc.pdf).
 
 Together with Erick Miguel Díaz López, I am organizing a learning seminar
