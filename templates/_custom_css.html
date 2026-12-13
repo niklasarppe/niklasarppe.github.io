@@ -69,4 +69,28 @@ body.prose-page main article {
   padding-top: 3rem;
 }
 
+/* drop-down abstracts: <details class="abstract"> */
+.prose p:has(+ details.abstract) {
+  margin-bottom: 0;
+}
+
+.prose details.abstract {
+  border: none;
+  padding: 0;
+  margin: 0.25em 0 1em 0;
+}
+
+.prose details.abstract summary {
+  cursor: pointer;
+  color: var(--primary-color);
+  font-size: 0.95em;
+  width: fit-content;
+}
+
+.prose details.abstract > div {
+  margin-top: 0.5em;
+  padding-left: 1em;
+  border-left: 2px solid var(--primary-pale-color);
+}
+
 </style>
