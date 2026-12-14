@@ -6,7 +6,7 @@ template = "prose.html"
 math = true
 +++
 
-My research so far has been in motivic homotopy theory, focusing on non-$\mathbf{A}^1$-invariant cohomology theories. I am now increasingly drawn to the Langlands program, in particular to the geometry and cohomology of Shimura varieties
+My research so far has been in motivic homotopy theory, focusing on non-$\mathbf{A}^1$-invariant cohomology theories. I am now increasingly drawn to the Langlands program, in particular to the geometry and cohomology of Shimura varieties.
 
 *On weight-filtered logarithmic crystalline cohomology*. In preparation.
 <details class="abstract">
