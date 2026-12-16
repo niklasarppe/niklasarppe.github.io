@@ -6,7 +6,7 @@ template = "prose.html"
 math = true
 +++
 
-My research so far has been in motivic homotopy theory, focusing on non-$\mathbf{A}^1$-invariant cohomology theories. I am now increasingly drawn to the Langlands program, in particular to the geometry and cohomology of Shimura varieties.
+I am increasingly drawn to the geometry, arithmetic, and cohomology of Shimura varieties and their role in the Langlands program. Much of my work so far has been on non-$\mathbf{A}^1$-invariant cohomology theories of schemes, using techniques from motivic homotopy theory. I remain interested in using these methods to develop a $p$-adic analogue of mixed Hodge theory.
 
 *On weight-filtered logarithmic crystalline cohomology*. In preparation.
 <details class="abstract">
