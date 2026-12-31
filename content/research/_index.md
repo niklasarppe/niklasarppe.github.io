@@ -25,7 +25,7 @@ Annala and Pstrągowski recently constructed canonical weight filtrations on kgl
 <summary>Abstract</summary>
 <div>
 
-We construct a motivic spectrum $q\text{-}\mathrm{dR}^\mathrm{mot}$ in Annala--Hoyois--Iwasa's category of non-$\mathbf{A}^1$-invariant motivic spectra representing global $q$-de Rham cohomology without reference to orientations. Moreover, we show that this is compatible with the motivic spectra representing de Rham and prismatic cohomology. We then construct a $q$-de Rham first Chern class, and use it to prove that $q$-de Rham cohomology satisfies a projective bundle formula and that $q\text{-}\mathrm{dR}^\mathrm{mot}$ is orientable in the sense of Annala--Iwasa.
+We construct a motivic spectrum $q\text{-}\mathrm{dR}^\mathrm{mot}$ in Annala--Hoyois--Iwasa's category of non-$\mathbf{A}^1$-invariant motivic spectra representing global $q$-de Rham cohomology without reference to orientations. Moreover, we show that this is compatible with the motivic spectra representing de Rham and prismatic cohomology. We then construct a $q$-de Rham first Chern class, and use it to prove that $q$-de Rham cohomology satisfies a projective bundle formula and that $q\text{-}\mathrm{dR}^\mathrm{mot}$ is orientable in the sense of Annala--Iwasa. Finally, we equip $q\text{-}\mathrm{dR}^\mathrm{mot}$ with a canonical $\mathbf{E}_\infty$-algebra structure, show that it has a unique orientation, and deduce Poincaré duality, Gysin maps, and a blow-up formula for $q$-de Rham cohomology.
 
 </div>
 </details>
